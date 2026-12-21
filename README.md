@@ -2,6 +2,8 @@
 
 ### Compare machine learning and deep learning for a simple temperature conversion
 
+![Flask](https://img.shields.io/badge/Flask-111827?style=for-the-badge&logo=flask&logoColor=white) ![ML](https://img.shields.io/badge/ML-FF6B35?style=for-the-badge) ![Deep learning](https://img.shields.io/badge/Deep_Learning-7C3AED?style=for-the-badge)
+
 [Overview](#overview) · [Features](#features) · [How it works](#how-it-works) · [Run locally](#run-locally)
 
 ## Overview
